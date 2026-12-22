@@ -13,11 +13,6 @@ Decides whether an ambiguous product requirement is ready to build, and shows th
 
 Models propose findings; a deterministic policy computes the readiness state, and every finding has to cite retrieved evidence by ID and exact quote — no model can talk the system into READY. Built alongside the Claude Certified Architect curriculum.
 
-### 📓 [gkeep2notion](https://github.com/chattyyee/gkeep2notion)
-![top language](https://img.shields.io/github/languages/top/chattyyee/gkeep2notion)
-
-Exports notes and lists from Google Keep and imports them into Notion.
-
 ## A bit about me
 
 Five years doing two jobs on the same data: building the pipelines, then deciding what gets built on top of them.
